@@ -5,15 +5,15 @@ Thank you to everyone who has helped build the Summit Events App. This list is g
 <!-- CONTRIBUTORS:START -->
 | Contributor | GitHub | Commits | Active |
 |---|---|---|---|
-| [Thaddaeus Dahlberg](https://github.com/tcdahlberg) | @tcdahlberg | 1092 | 2019–2026 |
-| [Ryan Blake](https://github.com/rdblake21) | @rdblake21 | 148 | 2020–2026 |
+| [Thaddaeus Dahlberg](https://github.com/tcdahlberg) | @tcdahlberg | 1094 | 2019–2026 |
+| [Ryan Blake](https://github.com/rdblake21) | @rdblake21 | 152 | 2020–2026 |
 | [Jim Hubert](https://github.com/jimhubert) | @jimhubert | 92 | 2020–2021 |
 | [Matt Hubert](https://github.com/Scarrien) | @Scarrien | 70 | 2020–2022 |
+| [DavidCuentasMar](https://github.com/DavidCuentasMar) | @DavidCuentasMar | 18 | 2024–2026 |
 | [Jeff Hilyard](https://github.com/jhilyard) | @jhilyard | 16 | 2020–2021 |
 | Jace Bryan | — | 14 | 2019–2020 |
 | [Mike Walter](https://github.com/walt0019) | @walt0019 | 10 | 2021–2025 |
 | [FrancisTR](https://github.com/FrancisTR) | @FrancisTR | 9 | 2023–2025 |
-| [David Cuentas Mar](https://github.com/DavidCuentasMar) | @DavidCuentasMar | 6 | 2024–2025 |
 | Tiago Ruivo | — | 6 | 2021 |
 | brandelle-unkrich | — | 5 | 2020–2021 |
 | David Ray | — | 5 | 2021 |
@@ -31,6 +31,7 @@ Thank you to everyone who has helped build the Summit Events App. This list is g
 | [Arvind Bhamidipati](https://github.com/arvindbhamidipati) | @arvindbhamidipati | 1 | 2025 |
 | Jason Lantz | — | 1 | 2020 |
 | [Matthew Blanski](https://github.com/MatthewBlanski) | @MatthewBlanski | 1 | 2021 |
+| Ryan Blake | — | 1 | 2026 |
 | tj-warfield | — | 1 | 2020 |
 <!-- CONTRIBUTORS:END -->
 
