@@ -257,13 +257,13 @@ public without sharing class SummitEventsContactMatching {
         String matchLog = '';
         if (!isEmpty) {
             if (noMatchBehavior.startsWithIgnoreCase('create') && newCreated && sObjectId != null) {
-                matchLog += matchingLog(sObjects, 'Match not found using Duplicate Rule <em>' + duplicateRule.replaceAll(' ', '_') + '</em></div>', 'New ' + sObjectType + ' created!', true, false);
+                matchLog += matchingLog(sObjects, 'Match not found using Duplicate Rule <em>' + duplicateRule.replaceAll(' ', '_') + '</em></div>', 'New ' + sObjectType + ' created!', true);
             }
             if (!sObjects.isEmpty() && !newCreated) {
                 if (multipleMatchBehavior.startsWithIgnoreCase('skip')) {
-                    matchLog += matchingLog(sObjects, 'Multiple matches found using Salesforce Duplicate Rule <em>' + duplicateRule.replaceAll(' ', '_') + '</em>, ' + sObjectType + ' matching skipped based on "Multiple Match Behavior" field value on Summit Events object', '', false, true);
+                    matchLog += matchingLog(sObjects, 'Multiple matches found using Salesforce Duplicate Rule <em>' + duplicateRule.replaceAll(' ', '_') + '</em>, ' + sObjectType + ' matching skipped based on "Multiple Match Behavior" field value on Summit Events object', '', false);
                 } else if (multipleMatchBehavior.equals('Match with most recently modified')) {
-                    matchLog += matchingLog(sObjects, 'Multiple matches found using Salesforce Duplicate Rule <em>' + duplicateRule.replaceAll(' ', '_') + '</em>, Most recently modified ' + sObjectType + ' was selected based on "Multiple Match Behavior" field value on Summit Events object', '', false, false);
+                    matchLog += matchingLog(sObjects, 'Multiple matches found using Salesforce Duplicate Rule <em>' + duplicateRule.replaceAll(' ', '_') + '</em>, Most recently modified ' + sObjectType + ' was selected based on "Multiple Match Behavior" field value on Summit Events object', '', false);
                 }
             }
         }
@@ -460,7 +460,7 @@ public without sharing class SummitEventsContactMatching {
         l.FirstName = reg.Registrant_First_Name__c;
         l.LastName = reg.Registrant_Last_Name__c;
         l.Email = reg.Registrant_Email__c;
-        if (!SummitEventsShared.personAccountsEnabled()) {
+        if(!SummitEventsShared.personAccountsEnabled()) {
             l.Company = reg.Preferred_First_Name_Formatted__c;
         }
         l.Company = reg.Preferred_First_Name_Formatted__c;
@@ -503,7 +503,7 @@ public without sharing class SummitEventsContactMatching {
     }
 
     @TestVisible
-    private static String matchingLog(List<SObject> foundObjects, String heading1, String heading2, Boolean isNew, Boolean noMultiMatch) {
+    private static String matchingLog(List<SObject> foundObjects, String heading1, String heading2, Boolean isNew) {
         String mOut = '';
         if (String.isNotBlank(heading1)) {
             mOut += '<div class="slds-text-heading_small slds-m-vertical_medium"><p>' + heading1 + '</p></div>';
@@ -580,7 +580,7 @@ public without sharing class SummitEventsContactMatching {
                 String action = 'Skipped';
                 if (isNew) {
                     action = 'Created';
-                } else if (isFirst && !noMultiMatch) {
+                } else if (isFirst) {
                     action = 'Selected';
                 }
 
@@ -610,7 +610,7 @@ public without sharing class SummitEventsContactMatching {
         matchRow += '<td data-label="Email"><div class="slds-truncate">' + email + '</div></td>';
         matchRow += '<td data-label="Zip"><div class="slds-truncate">' + zip + '</div></td>';
         matchRow += '<td data-label="Action"><div class="slds-truncate"> ' + lastModifiedString + ' </div></td>';
-        if (action.equalsIgnoreCase('selected')) {
+        if(action.equalsIgnoreCase('selected')) {
             action = '<strong>' + action + '</strong>';
         }
         matchRow += '<td data-label="Action"><div class="slds-truncate"> ' + action + ' </div></td>';

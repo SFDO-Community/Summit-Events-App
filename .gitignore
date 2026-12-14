@@ -45,3 +45,5 @@ node_modules/
 ai-logs/
 .playwright-report/
 .playwright-mcp/
+
+/.awb/
