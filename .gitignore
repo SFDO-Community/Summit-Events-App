@@ -43,3 +43,4 @@ node_modules/
 **/graphql.config.yml
 /ai-logs/
 /.playwright-mcp/
+/.awb/
