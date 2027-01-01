@@ -5,7 +5,7 @@ Thank you to everyone who has helped build the Summit Events App. This list is g
 <!-- CONTRIBUTORS:START -->
 | Contributor | GitHub | Commits | Active |
 |---|---|---|---|
-| [Thaddaeus Dahlberg](https://github.com/tcdahlberg) | @tcdahlberg | 1094 | 2019–2026 |
+| [Thaddaeus Dahlberg](https://github.com/tcdahlberg) | @tcdahlberg | 1104 | 2019–2026 |
 | [Ryan Blake](https://github.com/rdblake21) | @rdblake21 | 152 | 2020–2026 |
 | [Jim Hubert](https://github.com/jimhubert) | @jimhubert | 92 | 2020–2021 |
 | [Matt Hubert](https://github.com/Scarrien) | @Scarrien | 70 | 2020–2022 |
@@ -25,6 +25,7 @@ Thank you to everyone who has helped build the Summit Events App. This list is g
 | [Cori O'Brien](https://github.com/coriobriensfdo) | @coriobriensfdo | 2 | 2021–2025 |
 | d.fuller | — | 2 | 2020 |
 | David Reed | — | 2 | 2023 |
+| Jeremiah Edwards | — | 2 | 2026 |
 | [kreynen](https://github.com/kreynen) | @kreynen | 2 | 2023 |
 | Paul Prescod | — | 2 | 2023 |
 | tschug | — | 2 | 2024 |
